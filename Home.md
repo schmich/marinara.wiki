@@ -1,3 +1,3 @@
 ## Contributing
 
-- [Translation Guide](../Translation-Guide)
+- [Translation Guide](Translation-Guide)
