@@ -1,1 +1,3 @@
-Welcome to the marinara wiki!
+# Contributing
+
+- [Translation Guide](../Translation-Guide)
