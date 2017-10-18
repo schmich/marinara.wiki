@@ -32,7 +32,35 @@ git push
 
 ## Translation Notes
 
+In general, the style (capitalization) of messages should be preserved.
 
+Example message:
+
+```
+"start_focusing": {
+  "message": "Start Focusing",
+  "description": "Menu entry to start a Focus session. Shown in the dropdown menu."
+}
+```
+
+Only the `message` property needs to be translated. The `description` property just provides context and _does not_ need to be translated.
+
+Some messages are parameterized and have variable placeholders. For example:
+
+```
+"pomodoro_count_many": {
+  "message": "$count$ Pomodoros",
+  "description": "Label for many Pomodoros. Shown on the expiration page.",
+  "placeholders": {
+    "count": {
+      "content": "$1",
+      "example": "10"
+    }
+  }
+}
+```
+
+Like in the previous example, only the `message` property needs to be localized. In this case, however, `$count$` is a parameter and should not be localized.
 
 ## Language IDs
 
