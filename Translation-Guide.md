@@ -32,7 +32,7 @@ git push
 
 ## Translation Notes
 
-Where appropriate, the style (capitalization) of messages should be preserved.
+Where possible, the capitalization of messages should be preserved since some are used for titles and button text. Newlines (`\n`) should be preserved.
 
 Example message:
 
