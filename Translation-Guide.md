@@ -1,21 +1,88 @@
-For example, if you want to add translations for German:
+## Walkthrough
 
-0. Reply to this issue and let others know that you're working on the translation
-1. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/)
-2. Find your target language ID in the table below (for German, the ID is `de`)
-3. Copy the existing English messages to your new locale under `src/_locales`:
+An example walkthrough of translating to German:
+
+1. Reply to [this issue](https://github.com/schmich/marinara/issues/78) and let others know that you're working on the translation
+
+2. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/)
+
+3. Find your target language ID in the table below (for German, the ID is `de`)
+
+4. Copy the existing English messages to your new locale under `src/_locales`:
 ```
 cd /path/to/marinara
 cp -R src/_locales/en src/_locales/de
 ```
-4. Edit the translations: `$EDITOR src/_locales/de/messages.json`
-5. _(Optional)_ Test your translations:
+
+5. Edit the translations: `$EDITOR src/_locales/de/messages.json`
+
+6. _(Optional)_ Test your translations:
 - If needed, [setup Chrome to run with your locale](https://developer.chrome.com/extensions/i18n#locales-testing)
 - Install the local Marinara extension
 - ...
-6. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
+
+7. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
 ```
 git add src/_locales/de
 git commit -am "Add German translations."
 git push
 ```
+
+## Language IDs
+
+ID | Language
+-- | --
+ar | Arabic
+am | Amharic
+bg | Bulgarian
+bn | Bengali
+ca | Catalan
+cs | Czech
+da | Danish
+de | German
+el | Greek
+en | English
+en_GB | English (Great Britain)
+en_US | English (USA)
+es | Spanish
+es_419 | Spanish (Latin America and Caribbean)
+et | Estonian
+fa | Persian
+fi | Finnish
+fil | Filipino
+fr | French
+gu | Gujarati
+he | Hebrew
+hi | Hindi
+hr | Croatian
+hu | Hungarian
+id | Indonesian
+it | Italian
+ja | Japanese
+kn | Kannada
+ko | Korean
+lt | Lithuanian
+lv | Latvian
+ml | Malayalam
+mr | Marathi
+ms | Malay
+nl | Dutch
+no | Norwegian
+pl | Polish
+pt_PT | Portuguese (Portugal)
+pt_BR | Portuguese (Brazil)
+ro | Romanian
+ru | Russian
+sk | Slovak
+sl | Slovenian
+sr | Serbian
+sv | Swedish
+sw | Swahili
+ta | Tamil
+te | Telugu
+th | Thai
+tr | Turkish
+uk | Ukrainian
+vi | Vietnamese
+zh_CN | Chinese (China)
+zh_TW | Chinese (Taiwan)
