@@ -18,8 +18,11 @@ cp -R src/_locales/en src/_locales/de
 
 6. _(Optional)_ Test your translations:
 - If needed, [setup Chrome to run with your locale](https://developer.chrome.com/extensions/i18n#locales-testing)
-- Install the local Marinara extension
-- ...
+- Install the Marinara extension from source:
+  - Chrome > Extensions
+  - Enable "Developer mode"
+  - Click "Load unpacked extension..."
+  - Browse to /path/to/marinara/src and open it
 
 7. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
 ```
