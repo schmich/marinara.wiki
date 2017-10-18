@@ -60,7 +60,7 @@ Some messages are parameterized and have variable placeholders. For example:
 }
 ```
 
-Like in the previous example, only the `message` property needs to be localized. In this case, however, `$count$` is a parameter and should not be localized.
+Like in the previous example, only the `message` property needs to be localized. In this case, however, `$count$` is a parameter and _should not_ be localized.
 
 ## Language IDs
 
