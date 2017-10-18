@@ -2,11 +2,11 @@
 
 An example walkthrough of translating to German:
 
-1. [Reply to this issue](https://github.com/schmich/marinara/issues/78) and let others know that you're working on the translation; check to make sure the translation hasn't already been completed
+1. [Reply to this issue](https://github.com/schmich/marinara/issues/78) and let others know that you're working on the translation. Check to make sure the translation hasn't already been completed.
 
-2. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/)
+2. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/).
 
-3. Find your target language ID [in the table below](#language-ids); for German, the ID is `de`
+3. Find your target language ID [in the table below](#language-ids). For German, the ID is `de`.
 
 4. Copy the existing English messages to your new locale under `src/_locales`:
 ```
@@ -28,11 +28,11 @@ git commit -am "Add German translations."
 git push
 ```
 
-8. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/)
+8. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/).
 
 ## Translation Notes
 
-In general, the style (capitalization) of messages should be preserved.
+Where appropriate, the style (capitalization) of messages should be preserved.
 
 Example message:
 
