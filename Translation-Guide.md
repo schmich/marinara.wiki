@@ -6,7 +6,7 @@ An example walkthrough of translating to German:
 
 2. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/)
 
-3. Find your target language ID [in the table below](#language-ids) (for German, the ID is `de`)
+3. Find your target language ID [in the table below](#language-ids). For German, the ID is `de`.
 
 4. Copy the existing English messages to your new locale under `src/_locales`:
 ```
