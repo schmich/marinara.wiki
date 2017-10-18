@@ -2,7 +2,7 @@
 
 An example walkthrough of translating to German:
 
-1. Reply to [this issue](https://github.com/schmich/marinara/issues/78) and let others know that you're working on the translation
+1. [Reply to this issue](https://github.com/schmich/marinara/issues/78) and let others know that you're working on the translation
 
 2. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/)
 
@@ -27,6 +27,8 @@ git add src/_locales/de
 git commit -am "Add German translations."
 git push
 ```
+
+8. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/)
 
 ## Language IDs
 
