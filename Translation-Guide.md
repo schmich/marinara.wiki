@@ -1,6 +1,6 @@
 ## Walkthrough
 
-An example walkthrough of translating to German:
+An example walkthrough of translating to German, assuming you're on macOS:
 
 1. [Reply to this issue](https://github.com/schmich/marinara/issues/78) and let others know that you're working on the translation. Check to make sure the translation hasn't already been completed.
 
