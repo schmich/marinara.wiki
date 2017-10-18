@@ -14,7 +14,7 @@ cd /path/to/marinara
 cp -R src/_locales/en src/_locales/de
 ```
 
-5. Edit the translations: `$EDITOR src/_locales/de/messages.json`
+5. Edit the translations: `$EDITOR src/_locales/de/messages.json`. See the [translation notes](#translation-notes) for details.
 
 6. _(Optional)_ Test your translations:
 - If needed, [setup Chrome to run with your locale](https://developer.chrome.com/extensions/i18n#locales-testing)
@@ -29,6 +29,10 @@ git push
 ```
 
 8. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/)
+
+## Translation Notes
+
+
 
 ## Language IDs
 
