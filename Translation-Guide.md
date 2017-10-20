@@ -28,14 +28,16 @@ cp -R src/_locales/en src/_locales/de
   - Click "Load unpacked extension..."
   - Browse to /path/to/marinara/src and open it
 
-8. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
+8. Update [`CONTRIBUTORS.md`](https://github.com/schmich/marinara/blob/master/CONTRIBUTORS.md) and add yourself to the list.
+
+9. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
 ```
 git add src/_locales/de
 git commit -am "Add German translations."
 git push
 ```
 
-9. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/).
+10. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/).
 
 ## Translation Notes
 
