@@ -6,21 +6,19 @@ An example walkthrough of translating to German, assuming you're on macOS:
 
 1. Make sure the translation hasn't already been done. Check [`src/_locales`](https://github.com/schmich/marinara/tree/master/src/_locales) to see if there is an existing translation. Some translations are incomplete and could use attention.
 
-2. [Reply to this issue](https://github.com/schmich/marinara/issues/78) and let others know that you're working on the translation.
+2. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/).
 
-3. [Fork this repository](https://help.github.com/articles/fork-a-repo/) and [clone your fork to your computer](https://help.github.com/articles/cloning-a-repository/).
+3. Find your target language ID [in the table below](#language-ids). For German, the ID is `de`.
 
-4. Find your target language ID [in the table below](#language-ids). For German, the ID is `de`.
-
-5. Copy the existing English messages to your new locale under `src/_locales`:
+4. Copy the existing English messages to your new locale under `src/_locales`:
 ```
 cd /path/to/marinara
 cp -R src/_locales/en src/_locales/de
 ```
 
-6. Translate the messages: `$EDITOR src/_locales/de/messages.json`. See the [translation notes](#translation-notes) for details.
+5. Translate the messages: `$EDITOR src/_locales/de/messages.json`. See the [translation notes](#translation-notes) for details.
 
-7. _(Optional)_ Test your translations:
+6. _(Optional)_ Test your translations:
 - If needed, [setup Chrome to run with your locale](https://developer.chrome.com/extensions/i18n#locales-testing)
 - Install the Marinara extension from source:
   - Chrome > Extensions
@@ -28,16 +26,16 @@ cp -R src/_locales/en src/_locales/de
   - Click "Load unpacked extension..."
   - Browse to /path/to/marinara/src and open it
 
-8. Update [`CONTRIBUTORS.md`](https://github.com/schmich/marinara/blob/master/CONTRIBUTORS.md) and add yourself to the list.
+7. Update [`CONTRIBUTORS.md`](https://github.com/schmich/marinara/blob/master/CONTRIBUTORS.md) and add yourself to the list.
 
-9. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
+8. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
 ```
 git add src/_locales/de
 git commit -am "Add German translations."
 git push
 ```
 
-10. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/).
+9. [Submit a pull request](https://help.github.com/articles/creating-a-pull-request/).
 
 ## Translation Notes
 
