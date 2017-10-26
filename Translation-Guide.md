@@ -26,7 +26,7 @@ cp -R src/_locales/en src/_locales/de
   - Click "Load unpacked extension..."
   - Browse to /path/to/marinara/src and open it
 
-7. Update [`CONTRIBUTORS.md`](https://github.com/schmich/marinara/blob/master/CONTRIBUTORS.md) and add yourself to the list.
+7. Update [`CONTRIBUTORS.md`](https://github.com/schmich/marinara/blob/master/CONTRIBUTORS.md) and add yourself to the list (real name or GitHub username).
 
 8. [Commit](https://www.atlassian.com/git/tutorials/saving-changes) and [push](https://www.atlassian.com/git/tutorials/syncing#git-push) your changes
 ```
