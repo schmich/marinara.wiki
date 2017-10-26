@@ -108,7 +108,7 @@ ml | Malayalam
 mr | Marathi
 ms | Malay
 nl | Dutch
-no | Norwegian
+nb | Norwegian
 pl | Polish
 pt_PT | Portuguese (Portugal)
 pt_BR | Portuguese (Brazil)
