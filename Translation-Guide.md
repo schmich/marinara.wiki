@@ -1,6 +1,12 @@
 ## Walkthrough
 
-All of the localizable messages in Marinara are contained in the [`messages.json`](https://github.com/schmich/marinara/blob/master/src/_locales/en/messages.json) file. Only the `message` values in that file need to be translated. See [PR #105](https://github.com/schmich/marinara/pull/105) for a successful translation example.
+All of the localizable messages in Marinara are contained in the [`messages.json`](https://github.com/schmich/marinara/blob/master/src/_locales/en/messages.json) file. See [PR #105](https://github.com/schmich/marinara/pull/105) for a successful translation example.
+
+***-------- IMPORTANT -------- IMPORTANT -------- IMPORTANT --------***
+
+Only the `message` values in `messages.json` should be translated. The `description` values *should not* be translated.
+
+***-------- IMPORTANT -------- IMPORTANT -------- IMPORTANT --------***
 
 An example walkthrough of translating to German, assuming you're on macOS:
 
