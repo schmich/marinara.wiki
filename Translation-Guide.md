@@ -1,4 +1,4 @@
-## IMPORTANT
+# NOTICE
 
 **This guide has been replaced by the steps [described in this issue](https://github.com/schmich/marinara/issues/78). Follow the instructions there.**
 
