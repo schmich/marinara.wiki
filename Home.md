@@ -1,3 +1,1 @@
-## Contributing
-
-- [Translation Guide](Translation-Guide)
+# Wiki
